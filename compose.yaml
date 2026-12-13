@@ -2,13 +2,15 @@ x-cms-image: &cms-image
   image: joyafleet-backend:${JOYAFLEET_BACKEND_TAG:-local}
   build:
     context: .
+    args:
+      NODE_IMAGE: ${JOYAFLEET_BACKEND_BASE_IMAGE:-node:22-bookworm-slim}
 
 x-cms-database: &cms-database
   DATABASE_URL: postgresql://joya:${POSTGRES_PASSWORD:?Set a URL-safe PostgreSQL password}@db:5432/joyafleet
 
 services:
   db:
-    image: postgres:17-alpine
+    image: ${JOYAFLEET_POSTGRES_IMAGE:-postgres:17-alpine}
     restart: unless-stopped
     environment:
       POSTGRES_DB: joyafleet
