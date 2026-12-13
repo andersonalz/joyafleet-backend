@@ -1,0 +1,1 @@
+ALTER TABLE "MediaAsset" ADD COLUMN "width" INTEGER, ADD COLUMN "height" INTEGER;

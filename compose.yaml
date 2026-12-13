@@ -1,0 +1,57 @@
+x-cms-image: &cms-image
+  image: joyafleet-backend:${JOYAFLEET_BACKEND_TAG:-local}
+  build:
+    context: .
+
+x-cms-database: &cms-database
+  DATABASE_URL: postgresql://joya:${POSTGRES_PASSWORD:?Set a URL-safe PostgreSQL password}@db:5432/joyafleet
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: joyafleet
+      POSTGRES_USER: joya
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a URL-safe PostgreSQL password}
+    volumes:
+      - joya-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "joya", "-d", "joyafleet"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  cms-init:
+    image: joyafleet-backend:${JOYAFLEET_BACKEND_TAG:-local}
+    pull_policy: never
+    environment:
+      <<: *cms-database
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["sh", "-ec", "npm run migrate && npm run seed:blog"]
+
+  api:
+    <<: *cms-image
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${BACKEND_PORT:-4000}:4000"
+    environment:
+      <<: *cms-database
+      JOYAFLEET_ADMIN_PASSWORD_HASH: ${JOYAFLEET_ADMIN_PASSWORD_HASH:?Set the admin password hash}
+      JOYAFLEET_MEDIA_DIR: /var/lib/joyafleet/media
+    depends_on:
+      cms-init:
+        condition: service_completed_successfully
+    volumes:
+      - joya-media:/var/lib/joyafleet/media
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4000/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+
+volumes:
+  joya-postgres:
+  joya-media:

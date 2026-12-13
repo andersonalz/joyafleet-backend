@@ -1,0 +1,528 @@
+[
+  {
+    "locale": "en",
+    "path": "/blog/role-of-joya-fleet-in-commercial-airlines",
+    "document": {
+      "title": "The Strategic Role of Joya Fleet Software in Modern Commercial Airlines",
+      "description": "Discover how integrated flight scheduling, live OCC dispatch, automated FTL compliance, and fleet maintenance synchronization transform airline operational efficiency, flight safety, and overall profitability.",
+      "sections": [
+        {
+          "id": "article-details",
+          "visible": true,
+          "fields": {
+            "category": "Airline Management",
+            "date": "August 2026",
+            "readTime": "9 min read",
+            "authorName": "Captain Reza Alavi",
+            "authorRole": "VP of Flight Operations & Aviation Tech",
+            "tags": "Airline Tech\nOCC Dispatch\nFTL Compliance\nFleet Management\nAviation Digital Transformation",
+            "featured": true
+          },
+          "images": {}
+        },
+        {
+          "id": "article-intro",
+          "visible": true,
+          "fields": {
+            "body": "In today's highly competitive global aviation ecosystem, commercial airlines operate within an environment defined by tight profit margins, demanding regulatory safety mandates (CAO IRI, EASA, FAA), and unpredictable operational disruptions. Managing an airline is no longer merely about flying aircraft—it is a high-stakes synchronization challenge involving flight crews, maintenance schedules, passenger bookings, fuel management, and real-time dispatch releases. Joya Fleet software stands at the absolute center of this digital evolution, acting as the intelligent nervous system for modern air carriers.",
+            "executiveSummary": "The commercial aviation industry demands seamless integration across complex operational silos. Joya Fleet connects the Operations Control Center (OCC), commercial schedule planners, crew management, continuing airworthiness (CAMO), and finance into a unified real-time ecosystem. By automating routine compliance checks and surfacing immediate predictive insights, Joya Fleet significantly lowers operating costs while ensuring uncompromising flight safety."
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-1",
+          "visible": true,
+          "fields": {
+            "heading": "1. Centralized Operational Control (OCC) & Live Dispatch",
+            "body": "Traditional airline operations frequently suffer from fragmented communication between the Flight Operations Center, airport ground handling agents, and flight dispatchers. When delays occur due to adverse weather or airspace congestion, manual tracking creates costly ripple effects across downstream flight legs.\n\nJoya Fleet replaces disconnected spreadsheets and legacy terminal screens with a single, synchronized OCC control dashboard. Dispatchers and duty managers obtain instant visual feedback on flight movement logs, ATC slot allocations, and automated electronic dispatch releases, ensuring every flight departs with maximum situational awareness and minimal turnaround delay.",
+            "quote": "By unifying scheduling and live movement tracking into a single source of truth, Joya Fleet helps airlines reduce ground delay costs by up to 30%.",
+            "bulletPoints": "Real-time flight tracking and automated movement logs (OUT, OFF, ON, IN)\nInstant electronic dispatch release distribution with synchronized fuel calculations\nLive slot coordination and automated IATA delay code tracking"
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-2",
+          "visible": true,
+          "fields": {
+            "heading": "2. Automated FTL Compliance & Intelligent Crew Rostering",
+            "body": "Flight Crew Flight Time Limitations (FTL) and duty rest requirements represent one of the most strictly enforced regulatory mandates in civil aviation. A single unintentional duty period overshoot can ground an entire crew or trigger severe regulatory sanctions from aviation authorities such as CAO IRI or EASA.\n\nJoya Fleet's built-in algorithmic FTL Engine automatically calculates flight duty periods, rest windows, cumulative flight time limits, and time zone acclimatization states in real time. Planners can draft rosters with total confidence, knowing the system surfaces potential fatigue conflicts long before duties are published to crew mobile applications.",
+            "quote": "Automated FTL checks prevent duty period overshoots, protecting pilot alertness while dramatically easing the operational burden on crew schedulers.",
+            "bulletPoints": "Instant validation against national and international FTL regulatory standards\nReal-time duty trade management and standby roster substitution\nAutomated crew endorsement, medical certificate, and license expiry alerts"
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-3",
+          "visible": true,
+          "fields": {
+            "heading": "3. Seamless Fleet Availability & Maintenance Synchronization",
+            "body": "A major source of airline operational friction occurs when commercial schedulers assign an aircraft that is due for an imperative maintenance check (A-Check, C-Check) or has pending Minimum Equipment List (MEL) restrictions.\n\nJoya Fleet bridges the gap between CAMO (Continuing Airworthiness Management Organization) and OCC operations. Commercial schedulers immediately view real-time airframe flight hours, remaining engine cycle limits, open tech log items, and planned maintenance down-times. This prevents unexpected Aircraft On Ground (AOG) emergencies and maximizes fleet availability.",
+            "quote": "",
+            "bulletPoints": "Direct visibility into airframe and engine flight hours/cycles\nReal-time tracking of MEL deferrals and operational limitations\nAutomated maintenance slot booking integrated with commercial schedules"
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-4",
+          "visible": true,
+          "fields": {
+            "heading": "4. Data-Driven Executive Analytics & Turnaround Optimization",
+            "body": "Data is the primary currency of modern airline management. Joya Fleet captures thousands of operational data points daily—from block fuel consumption and load factors to sector punctuality and crew utilization rates.\n\nThrough configurable reporting modules, airline executives gain transparent visibility into key performance indicators (KPIs). Custom reporting templates enable operators to identify ground handling bottlenecks, evaluate route profitability, and drive continuous operational excellence.",
+            "quote": "",
+            "bulletPoints": ""
+          },
+          "images": {}
+        },
+        {
+          "id": "article-takeaways",
+          "visible": true,
+          "fields": {
+            "body": "Joya Fleet integrates flight scheduling, OCC dispatch, crew FTL compliance, and fleet maintenance into one unified ecosystem.\nAutomated compliance engines eliminate regulatory risks and guarantee strict adherence to civil aviation mandates.\nReal-time fleet status synchronization prevents communication breakdowns between engineering teams and flight operations.\nAirlines achieve higher On-Time Performance (OTP), reduced fuel wastage, and optimal fleet asset utilization."
+          },
+          "images": {}
+        }
+      ]
+    }
+  },
+  {
+    "locale": "en",
+    "path": "/blog/automating-ftl-easa-cao-compliance",
+    "document": {
+      "title": "Navigating EASA & CAO FTL Regulations with Automated Compliance Engines",
+      "description": "How modern commercial airlines eliminate human calculation errors in pilot duty rosters using automated fatigue risk management rules and real-time FTL validation.",
+      "sections": [
+        {
+          "id": "article-details",
+          "visible": true,
+          "fields": {
+            "category": "Crew & Compliance",
+            "date": "July 2026",
+            "readTime": "6 min read",
+            "authorName": "Sina Rezaei",
+            "authorRole": "Lead Aviation Systems Architect",
+            "tags": "FTL Engine\nCrew Safety\nFatigue Risk\nAviation Rules",
+            "featured": false
+          },
+          "images": {}
+        },
+        {
+          "id": "article-intro",
+          "visible": true,
+          "fields": {
+            "body": "Managing flight and duty time limitations (FTL) is one of the most critical responsibilities of any airline crew planning department. This article explores how algorithmic validation engines eliminate fatigue risks and guarantee total regulatory compliance.",
+            "executiveSummary": "Modern aviation safety standards demand zero errors in crew duty scheduling. Algorithmic FTL enforcement prevents pilot fatigue while giving airline crew managers complete clarity during unexpected disruptions."
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-1",
+          "visible": true,
+          "fields": {
+            "heading": "1. The Complexity of Multi-Leg & Night Duty FTL Calculations",
+            "body": "Calculating duty period extensions, acclimatization states, and minimum rest periods across multiple time zones is highly error-prone when performed manually.\n\nJoya Fleet's automated engine cross-references pilot duty logs against civil aviation regulations instantly, highlighting potential violations prior to roster publication.",
+            "quote": "",
+            "bulletPoints": ""
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-2",
+          "visible": true,
+          "fields": {
+            "heading": "2. Real-Time Disruption Management & Standby Swapping",
+            "body": "When a delay occurs, duty time limits can easily be exceeded. Joya Fleet automatically suggests qualified standby crew members who comply with rest rules.\n\nThis automated logic prevents grounded aircraft caused by crew duty timeout violations.",
+            "quote": "",
+            "bulletPoints": ""
+          },
+          "images": {}
+        },
+        {
+          "id": "article-takeaways",
+          "visible": true,
+          "fields": {
+            "body": "Instant warning alerts for duty time overshoots.\nSeamless integration with crew mobile schedule apps.\nComplete audit trail for civil aviation authority inspections."
+          },
+          "images": {}
+        }
+      ]
+    }
+  },
+  {
+    "locale": "en",
+    "path": "/blog/reducing-aog-with-connected-maintenance",
+    "document": {
+      "title": "Bridging the Gap Between Engineering and OCC to Minimize AOG Situations",
+      "description": "Explore practical workflows for sharing aircraft tech log statuses directly with flight dispatchers to prevent operational cancellations and unscheduled grounded aircraft.",
+      "sections": [
+        {
+          "id": "article-details",
+          "visible": true,
+          "fields": {
+            "category": "Fleet Maintenance",
+            "date": "June 2026",
+            "readTime": "7 min read",
+            "authorName": "Eng. Maryam Hassani",
+            "authorRole": "CAMO & Maintenance Systems Specialist",
+            "tags": "CAMO\nAOG Prevention\nTech Log\nMaintenance Sync",
+            "featured": false
+          },
+          "images": {}
+        },
+        {
+          "id": "article-intro",
+          "visible": true,
+          "fields": {
+            "body": "Aircraft On Ground (AOG) events represent the most expensive unscheduled operational disruption for commercial airlines. Connecting CAMO data directly with dispatch reduces turnaround friction dramatically.",
+            "executiveSummary": "Preventing costly AOG cancellations requires live synchronization between maintenance engineering and dispatch. Live MEL status sharing empowers dispatchers to make informed fleet assignment decisions."
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-1",
+          "visible": true,
+          "fields": {
+            "heading": "1. Real-Time MEL Expiration & Deferred Defect Visibility",
+            "body": "By embedding Minimum Equipment List (MEL) expiration timers inside the OCC flight dispatch dashboard, dispatchers never assign restricted airframes to incompatible routes.\n\nThis proactive synchronization ensures engineering teams have sufficient ground windows for scheduled maintenance without disrupting commercial revenue flights.",
+            "quote": "",
+            "bulletPoints": ""
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-2",
+          "visible": true,
+          "fields": {
+            "heading": "2. Predictive Part Replacements & Work Order Tracking",
+            "body": "Tracking component flight cycles allows maintenance managers to order replacement parts prior to failure, eliminating long AOG waits at remote outstations.",
+            "quote": "",
+            "bulletPoints": ""
+          },
+          "images": {}
+        },
+        {
+          "id": "article-takeaways",
+          "visible": true,
+          "fields": {
+            "body": "Live visibility into airframe flying hours and remaining engine cycles.\nProactive scheduling of maintenance slots during low-demand periods.\nSignificant reduction in emergency charter and cancellation costs."
+          },
+          "images": {}
+        }
+      ]
+    }
+  },
+  {
+    "locale": "en",
+    "path": "/blog/mastering-airport-slot-coordination-gantt",
+    "document": {
+      "title": "Mastering Airport Slot Allocation and Interactive Gantt Schedule Drafting",
+      "description": "How schedule planners handle seasonal timetable creation, airport slot constraint checks, and fleet assignment using high-performance interactive Gantt timelines.",
+      "sections": [
+        {
+          "id": "article-details",
+          "visible": true,
+          "fields": {
+            "category": "Airline Management",
+            "date": "May 2026",
+            "readTime": "8 min read",
+            "authorName": "Kaveh Shahrouzi",
+            "authorRole": "Senior Flight Scheduling Director",
+            "tags": "Flight Scheduling\nAirport Slots\nGantt Timeline\nCommercial Planning",
+            "featured": false
+          },
+          "images": {}
+        },
+        {
+          "id": "article-intro",
+          "visible": true,
+          "fields": {
+            "body": "Creating a profitable airline timetable requires balancing airport slot availability, aircraft rotation constraints, maintenance buffers, and passenger demand forecast curves.",
+            "executiveSummary": "Visualizing complex airline schedules on drag-and-drop Gantt timelines reduces drafting time from weeks to hours, with instant collision detection for airport slot limits and aircraft ground times."
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-1",
+          "visible": true,
+          "fields": {
+            "heading": "1. Conflict-Free Timetable Drafting",
+            "body": "With Joya Fleet's Gantt scheduling environment, planners can drag flight legs across aircraft tails while receiving real-time warnings for buffer violations or slot mismatches.",
+            "quote": "",
+            "bulletPoints": ""
+          },
+          "images": {}
+        },
+        {
+          "id": "article-takeaways",
+          "visible": true,
+          "fields": {
+            "body": "Rapid scenario drafting for summer and winter schedules.\nAutomated collision detection for airport slot constraints.\nDirect export to SSIM (Standard Schedules Information Manual) formats."
+          },
+          "images": {}
+        }
+      ]
+    }
+  },
+  {
+    "locale": "fa",
+    "path": "/blog/role-of-joya-fleet-in-commercial-airlines",
+    "document": {
+      "title": "نقش جویا فلیت در مدیریت عملیات خطوط هوایی تجاری",
+      "description": "برنامه‌ریزی پرواز، دیسپچ، مدیریت محدودیت ساعات خدمه و هماهنگی نگهداری ناوگان چگونه به عملیات یکپارچهٔ خطوط هوایی کمک می‌کنند؟",
+      "sections": [
+        {
+          "id": "article-details",
+          "visible": true,
+          "fields": {
+            "category": "مدیریت خطوط هوایی",
+            "date": "اوت ۲۰۲۶",
+            "readTime": "۹ دقیقه مطالعه",
+            "authorName": "کاپیتان رضا علوی",
+            "authorRole": "معاون عملیات پرواز و فناوری هوانوردی",
+            "tags": "مرکز کنترل عملیات\nدیسپچ\nمحدودیت زمان پرواز\nمدیریت ناوگان",
+            "featured": true
+          },
+          "images": {}
+        },
+        {
+          "id": "article-intro",
+          "visible": true,
+          "fields": {
+            "body": "خطوط هوایی باید هم‌زمان حاشیهٔ سود محدود، الزامات ایمنی و اختلال‌های پیش‌بینی‌نشده را مدیریت کنند. برنامه‌ریزی خدمه، برنامهٔ نگهداری، مدیریت سوخت و تصمیم‌های دیسپچ به هماهنگی چند تیم وابسته است. جویا فلیت این گردش‌های کاری را به یک محیط مشترک منتقل می‌کند.",
+            "executiveSummary": "دسترسی مرکز کنترل عملیات، برنامه‌ریزان، تیم خدمه و مهندسی به داده‌های مشترک، دوباره‌کاری را کم می‌کند. کنترل‌های خودکار و گزارش‌های عملیاتی به تیم‌ها کمک می‌کنند موارد نیازمند بررسی را زودتر ببینند."
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-1",
+          "visible": true,
+          "fields": {
+            "heading": "مرکز کنترل عملیات و دیسپچ",
+            "body": "در شرایط نامساعد جوی یا محدودیت فضای پروازی، تأخیر یک پرواز می‌تواند بر چند مرحلهٔ بعدی اثر بگذارد. اطلاعات جداگانه در فایل‌های متعدد، دید تیم عملیات و عوامل فرودگاهی را محدود می‌کند.\n\nدر داشبورد مشترک، دیسپچر می‌تواند وضعیت حرکت پروازها، تخصیص اسلات و سوابق صدور مجوز پرواز را در کنار هم بررسی کند و تغییرات را سریع‌تر در اختیار تیم‌های درگیر بگذارد.",
+            "quote": "",
+            "bulletPoints": "ثبت زمان‌های حرکت، برخاست، فرود و توقف\nدسترسی به اطلاعات مجوز پرواز و محاسبات سوخت\nپیگیری اسلات و کدهای تأخیر"
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-2",
+          "visible": true,
+          "fields": {
+            "heading": "کنترل زمان خدمت و برنامه‌ریزی خدمه",
+            "body": "زمان پرواز، مدت خدمت و استراحت خدمه تابع قواعد مربوط به هر بهره‌بردار است. رعایت این قواعد در سفرهای چندمرحله‌ای و تغییرات لحظه‌ای برنامه دشوارتر می‌شود.\n\nکنترل‌های نرم‌افزاری می‌توانند مدت خدمت، استراحت، ساعات تجمعی پرواز و تغییر منطقهٔ زمانی را بر اساس قواعد تنظیم‌شده بررسی کنند. موارد نیازمند بازبینی پیش از انتشار برنامه به برنامه‌ریز نشان داده می‌شوند.",
+            "quote": "",
+            "bulletPoints": "بررسی محدودیت‌های تنظیم‌شده در برنامهٔ کاری\nمرور خدمهٔ آماده‌باش و امکان جایگزینی\nاطلاع از وضعیت اعتبار مدارک و صلاحیت‌ها"
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-3",
+          "visible": true,
+          "fields": {
+            "heading": "هماهنگی دسترسی هواپیما و نگهداری",
+            "body": "تخصیص هواپیمایی که موعد تعمیر دوره‌ای دارد یا با محدودیت تجهیزات روبه‌روست می‌تواند به تغییر برنامه منجر شود. اگر دادهٔ مهندسی و عملیات به هم متصل باشد، تیم می‌تواند محدودیت‌ها و زمان‌های برنامه‌ریزی‌شدهٔ عدم دسترسی را پیش از تخصیص هواپیما بررسی کند.",
+            "quote": "",
+            "bulletPoints": "مشاهدهٔ ساعات پرواز و چرخه‌ها در صورت اتصال داده‌ها\nپیگیری محدودیت‌های ثبت‌شدهٔ تجهیزات\nهماهنگی بازهٔ نگهداری با برنامهٔ پرواز"
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-4",
+          "visible": true,
+          "fields": {
+            "heading": "گزارش مدیریتی و بهبود زمان گردش",
+            "body": "شاخص‌هایی مانند مصرف سوخت، به‌موقع‌بودن پرواز و بهره‌برداری از خدمه در گزارش‌های قابل تنظیم کنار هم قرار می‌گیرند. تیم‌ها می‌توانند نقاط توقف گردش کار را شناسایی و تصمیم‌های خود را با داده‌های ثبت‌شده مقایسه کنند.",
+            "quote": "",
+            "bulletPoints": ""
+          },
+          "images": {}
+        },
+        {
+          "id": "article-takeaways",
+          "visible": true,
+          "fields": {
+            "body": "تیم‌های برنامه‌ریزی، عملیات، خدمه و نگهداری از اطلاعات مشترک استفاده می‌کنند.\nهشدارهای خودکار به شناسایی تداخل‌ها و محدودیت‌ها پیش از انتشار برنامه کمک می‌کنند.\nگزارش‌های عملیاتی مبنایی برای بررسی تأخیر و استفاده از ناوگان فراهم می‌کنند."
+          },
+          "images": {}
+        }
+      ]
+    }
+  },
+  {
+    "locale": "fa",
+    "path": "/blog/automating-ftl-easa-cao-compliance",
+    "document": {
+      "title": "بررسی خودکار محدودیت ساعات پرواز و خدمت خدمه",
+      "description": "فرایند بررسی محدودیت‌های زمان پرواز، استراحت و خدمت خدمه و نقش آن در بازبینی برنامه‌های پروازی.",
+      "sections": [
+        {
+          "id": "article-details",
+          "visible": true,
+          "fields": {
+            "category": "خدمه و انطباق",
+            "date": "ژوئیهٔ ۲۰۲۶",
+            "readTime": "۶ دقیقه مطالعه",
+            "authorName": "سینا رضایی",
+            "authorRole": "معمار سامانه‌های هوانوردی",
+            "tags": "محدودیت ساعات پرواز\nایمنی خدمه\nریسک خستگی",
+            "featured": false
+          },
+          "images": {}
+        },
+        {
+          "id": "article-intro",
+          "visible": true,
+          "fields": {
+            "body": "بررسی محدودیت‌های زمان پرواز و خدمت از وظایف اصلی تیم برنامه‌ریزی خدمه است. بررسی خودکار می‌تواند خطای محاسبه و موارد نیازمند بازبینی را زودتر مشخص کند.",
+            "executiveSummary": "در روال برنامه‌ریزی، قواعد استراحت و خدمت باید بر اساس مقررات قابل اعمال و تنظیمات بهره‌بردار بررسی شوند. هشدار نرم‌افزار به تصمیم تیم مسئول کمک می‌کند."
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-1",
+          "visible": true,
+          "fields": {
+            "heading": "پرواز چندمرحله‌ای، خدمت شبانه و مناطق زمانی",
+            "body": "محاسبهٔ حداقل استراحت، مدت خدمت و سازگاری با تغییر منطقهٔ زمانی در محاسبهٔ دستی دشوار است.\n\nموتور بررسی می‌تواند سوابق خدمت را با قواعد تنظیم‌شده مقایسه و موارد نیازمند رسیدگی را پیش از انتشار برنامه مشخص کند.",
+            "quote": "",
+            "bulletPoints": ""
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-2",
+          "visible": true,
+          "fields": {
+            "heading": "تأخیر پرواز و جایگزینی خدمهٔ آماده‌باش",
+            "body": "تأخیر ممکن است برنامهٔ شیفت را به سقف زمان خدمت نزدیک کند. در این وضعیت، برنامه‌ریز می‌تواند وضعیت استراحت و صلاحیت خدمهٔ آماده‌باش را بررسی کند و گزینه‌های جایگزینی را با توجه به قواعد عملیاتی ارزیابی کند.",
+            "quote": "",
+            "bulletPoints": ""
+          },
+          "images": {}
+        },
+        {
+          "id": "article-takeaways",
+          "visible": true,
+          "fields": {
+            "body": "هشدار نزدیک‌شدن به محدودیت زمان خدمت\nدسترسی به برنامهٔ منتشرشده در ابزار موبایلی خدمه\nامکان مرور سوابق برای بررسی و بازرسی"
+          },
+          "images": {}
+        }
+      ]
+    }
+  },
+  {
+    "locale": "fa",
+    "path": "/blog/reducing-aog-with-connected-maintenance",
+    "document": {
+      "title": "هماهنگی مهندسی و مرکز کنترل عملیات برای کاهش زمین‌گیری هواپیما",
+      "description": "چگونه اشتراک وضعیت نگهداری و دفتر فنی به تیم دیسپچ در تصمیم‌گیری دربارهٔ تخصیص هواپیما کمک می‌کند؟",
+      "sections": [
+        {
+          "id": "article-details",
+          "visible": true,
+          "fields": {
+            "category": "نگهداری ناوگان",
+            "date": "ژوئن ۲۰۲۶",
+            "readTime": "۷ دقیقه مطالعه",
+            "authorName": "مریم حسنی",
+            "authorRole": "متخصص سامانه‌های نگهداری و تداوم صلاحیت پروازی",
+            "tags": "زمین‌گیری هواپیما\nدفتر فنی\nنگهداری ناوگان\nCAMO",
+            "featured": false
+          },
+          "images": {}
+        },
+        {
+          "id": "article-intro",
+          "visible": true,
+          "fields": {
+            "body": "زمین‌گیری برنامه‌ریزی‌نشدهٔ هواپیما می‌تواند به تأخیر، لغو پرواز یا جابه‌جایی ناوگان منجر شود. اشتراک داده‌های واحد تداوم صلاحیت پروازی با دیسپچ، وضعیت هواپیما را هنگام تصمیم‌گیری روشن‌تر می‌کند.",
+            "executiveSummary": "در اختیار داشتن وضعیت فهرست حداقل تجهیزات و محدودیت‌های ثبت‌شده، به تیم عملیات کمک می‌کند پیش از تخصیص هواپیما، نیازهای مسیر را با وضعیت فنی آن مقایسه کند."
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-1",
+          "visible": true,
+          "fields": {
+            "heading": "مشاهدهٔ مهلت و محدودیت تجهیزات",
+            "body": "قرار دادن وضعیت محدودیت و مهلت رفع نواقص در نمای دیسپچ به تیم کمک می‌کند هواپیمای محدودشده را برای عملیات نامتناسب انتخاب نکند.\n\nهماهنگی زودهنگام همچنین زمان مناسبی برای تعمیرات برنامه‌ای فراهم می‌کند تا تداخل با پروازهای تجاری کم شود.",
+            "quote": "",
+            "bulletPoints": ""
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-2",
+          "visible": true,
+          "fields": {
+            "heading": "چرخهٔ قطعات و پیگیری دستور کار",
+            "body": "پیگیری چرخه‌های کارکرد قطعات به تیم نگهداری کمک می‌کند تعویض یا تأمین قطعه را برنامه‌ریزی کند. داشتن سوابق قطعه و دستور کار نیز بررسی وضعیت هواپیما در ایستگاه‌های دور از پایگاه را آسان‌تر می‌کند.",
+            "quote": "",
+            "bulletPoints": ""
+          },
+          "images": {}
+        },
+        {
+          "id": "article-takeaways",
+          "visible": true,
+          "fields": {
+            "body": "دسترسی به ساعات پرواز و چرخه‌های ثبت‌شدهٔ هواپیما و موتور\nهماهنگی بازهٔ نگهداری با دوره‌های کم‌تقاضا\nامکان کاهش تغییرهای اضطراری و لغوهای مرتبط با تخصیص ناوگان"
+          },
+          "images": {}
+        }
+      ]
+    }
+  },
+  {
+    "locale": "fa",
+    "path": "/blog/mastering-airport-slot-coordination-gantt",
+    "document": {
+      "title": "تخصیص اسلات فرودگاهی و تدوین برنامهٔ پرواز با نمودار گانت",
+      "description": "راهکارهای تدوین برنامهٔ فصلی، بررسی تداخل اسلات و تخصیص هواپیما در نمای زمان‌بندی تعاملی.",
+      "sections": [
+        {
+          "id": "article-details",
+          "visible": true,
+          "fields": {
+            "category": "مدیریت خطوط هوایی",
+            "date": "مه ۲۰۲۶",
+            "readTime": "۸ دقیقه مطالعه",
+            "authorName": "کاوه شهروزی",
+            "authorRole": "مدیر ارشد برنامه‌ریزی پرواز",
+            "tags": "برنامه‌ریزی پرواز\nاسلات فرودگاهی\nگانت",
+            "featured": false
+          },
+          "images": {}
+        },
+        {
+          "id": "article-intro",
+          "visible": true,
+          "fields": {
+            "body": "برای تنظیم برنامهٔ پرواز باید ظرفیت و اسلات فرودگاه، گردش هواپیما، بازه‌های نگهداری و تقاضای مسافر را هم‌زمان در نظر گرفت.",
+            "executiveSummary": "نمای گانت به برنامه‌ریز کمک می‌کند زمان‌بندی چند هواپیما را هم‌زمان ببیند و هنگام جابه‌جایی پرواز، تداخل اسلات یا فاصلهٔ ناکافی روی زمین را بررسی کند."
+          },
+          "images": {}
+        },
+        {
+          "id": "article-body-1",
+          "visible": true,
+          "fields": {
+            "heading": "بازبینی تداخل‌ها در زمان تدوین برنامه",
+            "body": "برنامه‌ریز می‌تواند مراحل پرواز را در نمای زمان‌بندی بین هواپیماها جابه‌جا کند. هشدارهای مربوط به محدودیت اسلات و حداقل فاصلهٔ بین دو پرواز، توجه او را به تغییراتی جلب می‌کنند که قبل از انتشار نیازمند بازبینی هستند.",
+            "quote": "",
+            "bulletPoints": ""
+          },
+          "images": {}
+        },
+        {
+          "id": "article-takeaways",
+          "visible": true,
+          "fields": {
+            "body": "مقایسهٔ سناریوهای برنامهٔ تابستان و زمستان\nبررسی تداخل‌های ناشی از محدودیت اسلات فرودگاهی\nخروجی برنامه در قالب SSIM در گردش کار پشتیبانی‌شده"
+          },
+          "images": {}
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,104 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Locale {
+  en
+  fa
+}
+
+enum ContentKind {
+  page
+  article
+  menu
+}
+
+enum DemoStatus {
+  new
+  in_progress
+  closed
+}
+
+model ContentEntry {
+  id           String               @id @default(uuid())
+  path         String               @unique
+  kind         ContentKind
+  translations ContentTranslation[]
+}
+
+model ContentTranslation {
+  id                  String           @id @default(uuid())
+  entryId             String
+  locale              Locale
+  draft               Json
+  draftVersion        Int              @default(1)
+  publishedRevisionId String?          @unique
+  deletedAt           DateTime?
+  updatedAt           DateTime         @updatedAt
+  entry               ContentEntry     @relation(fields: [entryId], references: [id], onDelete: Cascade)
+  revisions           ContentRevision[] @relation("TranslationRevisions")
+  publishedRevision   ContentRevision?  @relation("PublishedRevision", fields: [publishedRevisionId], references: [id], onDelete: SetNull)
+
+  @@unique([entryId, locale])
+  @@index([locale, deletedAt])
+}
+
+model ContentRevision {
+  id            String              @id @default(uuid())
+  translationId String
+  version       Int
+  document      Json
+  createdAt     DateTime            @default(now())
+  translation   ContentTranslation  @relation("TranslationRevisions", fields: [translationId], references: [id], onDelete: Cascade)
+  publishedBy   ContentTranslation? @relation("PublishedRevision")
+
+  @@unique([translationId, version])
+}
+
+model AdminSession {
+  tokenHash String   @id
+  expiresAt DateTime
+
+  @@index([expiresAt])
+}
+
+model NewsletterSubscription {
+  email     String   @id
+  locale    Locale
+  consentAt DateTime @default(now())
+}
+
+model MediaAsset {
+  id           String   @id @default(uuid())
+  filename     String   @unique
+  originalName String
+  mimeType     String
+  byteSize     Int
+  width        Int?
+  height       Int?
+  createdAt    DateTime @default(now())
+}
+
+model DemoRequest {
+  id             String     @id @default(uuid())
+  deduplicationKey String   @unique
+  locale         Locale
+  intent         String
+  module         String?
+  name           String
+  email          String
+  company        String
+  role           String?
+  operatorType   String?
+  message        String?
+  status         DemoStatus @default(new)
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+
+  @@index([status, createdAt])
+}
